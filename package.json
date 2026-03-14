@@ -1,0 +1,31 @@
+{
+  "name": "openclaw-provider-manager",
+  "version": "1.0.0",
+  "description": "OpenClaw Skill: Auto-discover AI provider models, track quota exhaustion across agents, and auto-switch models at runtime.",
+  "keywords": [
+    "openclaw",
+    "skill",
+    "ai-provider",
+    "model-manager",
+    "bailian",
+    "dashscope",
+    "deepseek",
+    "auto-switch",
+    "fallback"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/openclaw-provider-manager/openclaw-provider-manager"
+  },
+  "scripts": {
+    "discover": "node scripts/discover.js",
+    "registry": "node scripts/registry.js",
+    "sync": "node scripts/sync-config.js",
+    "setup": "node scripts/setup.js"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "proper-lockfile": "^4.1.2"
+  }
+}
