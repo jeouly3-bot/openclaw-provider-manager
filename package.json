@@ -1,23 +1,48 @@
 {
   "name": "openclaw-provider-manager",
-  "version": "1.0.0",
-  "description": "OpenClaw Skill: Auto-discover AI provider models, track quota exhaustion across agents, and auto-switch models at runtime.",
+  "version": "1.1.0",
+  "description": "Auto-discover AI provider models, track quota exhaustion across agents, and auto-switch models at runtime. Supports Bailian, DeepSeek, Zhipu, Kimi, OpenAI, SiliconFlow, and any OpenAI-compatible endpoint.",
   "keywords": [
     "openclaw",
     "skill",
     "ai-provider",
     "model-manager",
+    "quota",
+    "failover",
+    "auto-switch",
+    "fallback",
     "bailian",
     "dashscope",
     "deepseek",
-    "auto-switch",
-    "fallback"
+    "zhipu",
+    "kimi",
+    "openai",
+    "siliconflow",
+    "llm",
+    "multi-agent",
+    "model-discovery"
   ],
   "license": "MIT",
+  "author": "jeouly3-bot",
+  "homepage": "https://github.com/jeouly3-bot/openclaw-provider-manager#readme",
   "repository": {
     "type": "git",
-    "url": "https://github.com/openclaw-provider-manager/openclaw-provider-manager"
+    "url": "git+https://github.com/jeouly3-bot/openclaw-provider-manager.git"
   },
+  "bugs": {
+    "url": "https://github.com/jeouly3-bot/openclaw-provider-manager/issues"
+  },
+  "bin": {
+    "openclaw-pm": "bin/cli.js"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "scripts/",
+    "references/",
+    "SKILL.md",
+    "LICENSE"
+  ],
   "scripts": {
     "discover": "node scripts/discover.js",
     "registry": "node scripts/registry.js",
@@ -28,5 +53,8 @@
   "dependencies": {
     "commander": "^12.0.0",
     "proper-lockfile": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=16.0.0"
   }
 }

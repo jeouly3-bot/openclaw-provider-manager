@@ -1,0 +1,6 @@
+node_modules/
+.provider-registry.json
+*.bak
+*.bak-*
+*.tmp
+.test-*
