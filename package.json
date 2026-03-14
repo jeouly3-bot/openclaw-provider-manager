@@ -22,7 +22,8 @@
     "discover": "node scripts/discover.js",
     "registry": "node scripts/registry.js",
     "sync": "node scripts/sync-config.js",
-    "setup": "node scripts/setup.js"
+    "setup": "node scripts/setup.js",
+    "health-check": "node scripts/health-check.js"
   },
   "dependencies": {
     "commander": "^12.0.0",
